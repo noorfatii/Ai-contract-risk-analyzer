@@ -1,0 +1,37 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is made effective March 1, 2026, between Nexora
+Consulting Group ("Provider") and Falcon Manufacturing Co. ("Client").
+
+1. SERVICES
+Provider agrees to deliver IT infrastructure consulting services as outlined in Exhibit A.
+
+2. TERM
+This Agreement begins on March 1, 2026 and continues until February 28, 2027, unless
+terminated earlier in accordance with Section 5.
+
+3. PAYMENT TERMS
+Client shall pay Provider a monthly retainer of $12,000, due within 45 days of invoice.
+Late payments will incur a penalty fee of 8% per month, compounding.
+
+4. LIABILITY
+Provider's total liability under this Agreement shall be unlimited and shall extend to all
+direct, indirect, incidental, and consequential damages arising from the Services.
+
+5. TERMINATION
+Either party may terminate this Agreement immediately without cause and without notice.
+
+6. CONFIDENTIALITY
+Each party agrees to keep confidential information private during the term of this Agreement.
+
+7. DISPUTE RESOLUTION
+Any disputes arising under this Agreement will be handled as the parties see fit at the time.
+
+8. INDEMNIFICATION
+Client agrees to indemnify and hold harmless Provider from any and all claims, regardless
+of fault, including claims arising from Provider's own negligence.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement.
+
+Nexora Consulting Group                      Falcon Manufacturing Co.
+By: _____________________                    By: _____________________

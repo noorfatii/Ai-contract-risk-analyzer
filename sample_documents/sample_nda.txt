@@ -1,0 +1,38 @@
+NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of January 15, 2026
+("Effective Date") between BrightPath Technologies Inc., a company located at
+221 Innovation Drive, Austin, TX ("Disclosing Party"), and Quantum Retail Solutions LLC,
+located at 88 Market Street, San Francisco, CA ("Receiving Party").
+
+1. PURPOSE
+The parties wish to explore a potential business relationship regarding data analytics
+integration. In connection with this opportunity, the Disclosing Party may share certain
+confidential and proprietary information.
+
+2. CONFIDENTIAL INFORMATION
+"Confidential Information" means any technical, business, or financial information disclosed
+by the Disclosing Party, whether orally or in writing, that is designated as confidential.
+
+3. OBLIGATIONS
+The Receiving Party agrees to use the Confidential Information solely for evaluating the
+proposed business relationship and to protect it using at least the same degree of care it
+uses for its own confidential information.
+
+4. TERM
+This Agreement shall remain in effect for a period of time deemed necessary by the parties.
+
+5. PAYMENT
+Not applicable to this Agreement.
+
+6. GOVERNING LAW
+This Agreement will be governed by the laws of the State of Delaware.
+
+7. AUTO-RENEWAL
+This Agreement automatically renews for successive one-year terms unless either party
+provides notice of non-renewal, with no defined notice period specified.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the Effective Date.
+
+BrightPath Technologies Inc.                Quantum Retail Solutions LLC
+By: _____________________                   By: _____________________
